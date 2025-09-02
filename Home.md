@@ -1263,8 +1263,6 @@ class TodoViewModel : BaseMVIViewModel<...> {
 ### 🐛 Issue Reporting
 - [GitHub Issues](https://github.com/greathousesh/Lucid-MVI/issues)
 
-### 💬 Discussion and Support
-- [GitHub Discussions](https://github.com/greathousesh/Lucid-MVI/discussions)
 
 ### 🤝 Contributing
 - Fork the project
